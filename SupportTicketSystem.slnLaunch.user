@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "SupportTicketSystem.API\\SupportTicketSystem.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

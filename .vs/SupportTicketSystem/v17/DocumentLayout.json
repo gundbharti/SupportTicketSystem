@@ -1,0 +1,751 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\forms\\ticketlistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\ticketlistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\forms\\ticketlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\ticketlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\supportticketsystem.desktop\\forms\\ticketlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\ticketlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\forms\\ticketdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\ticketdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\forms\\ticketdetailsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\ticketdetailsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\forms\\ticketdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\ticketdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\models\\updatestatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\models\\updatestatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\models\\assignticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\models\\assignticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\supportticketsystem.desktop\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\forms\\createticketform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\createticketform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\models\\addcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\models\\addcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\supportticketsystem.desktop\\forms\\createticketform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\createticketform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\models\\ticketdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\models\\ticketdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\forms\\ticketlistform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\forms\\ticketlistform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\models\\createticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\models\\createticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\supportticketsystem.desktop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\supportticketsystem.desktop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.desktop\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}|SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj|solutionrelative:supportticketsystem.desktop\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\supportticketsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\supportticketsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\dtos\\addcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\dtos\\addcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\dtos\\updatestatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\dtos\\updatestatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\dtos\\assignticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\dtos\\assignticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\dtos\\createticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\dtos\\createticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\models\\ticketstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\models\\ticketstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\models\\ticketcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\supportticketsystem.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\supportticketsystem.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|d:\\supportticketsystem_assesment\\supportticketsystem\\supportticketsystem.api\\migrations\\20260313145709_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}|SupportTicketSystem.API\\SupportTicketSystem.API.csproj|solutionrelative:supportticketsystem.api\\migrations\\20260313145709_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TicketListForm.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketListForm.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\TicketListForm.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketListForm.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\TicketListForm.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA4wEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:36:35.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketListForm.Designer.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketListForm.Designer.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\TicketListForm.Designer.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketListForm.Designer.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\TicketListForm.Designer.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAhwGUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:05:59.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicketListForm.cs [Design]",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketListForm.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\TicketListForm.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketListForm.cs [Design]",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\TicketListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:20:27.97Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TicketDetailsForm.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:31:38.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TicketDetailsForm.Designer.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.Designer.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.Designer.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.Designer.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.Designer.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAhwJUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:44:15.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TicketDetailsForm.cs [Design]",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.cs [Design]",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\TicketDetailsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:03:53.877Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Models\\Ticket.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\Ticket.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Models\\Ticket.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwBYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:06:52.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Services\\ApiService.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Services\\ApiService.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Services\\ApiService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAtwC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:08:07.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateStatusDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\UpdateStatusDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Models\\UpdateStatusDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\UpdateStatusDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Models\\UpdateStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:30:10.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AssignTicketDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\AssignTicketDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Models\\AssignTicketDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\AssignTicketDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Models\\AssignTicketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:40:23.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddCommentDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\AddCommentDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Models\\AddCommentDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\AddCommentDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Models\\AddCommentDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:10:37.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateTicketForm.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\CreateTicketForm.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\CreateTicketForm.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\CreateTicketForm.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\CreateTicketForm.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:02:12.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\LoginForm.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:09:28.177Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateTicketForm.cs [Design]",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\CreateTicketForm.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\CreateTicketForm.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\CreateTicketForm.cs [Design]",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\CreateTicketForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T16:48:26.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TicketDetailsDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\TicketDetailsDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Models\\TicketDetailsDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\TicketDetailsDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Models\\TicketDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:01:18.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TicketComment.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\TicketComment.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Models\\TicketComment.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\TicketComment.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Models\\TicketComment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:02:23.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\LoginForm.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:17:34.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\LoginDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Models\\LoginDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\LoginDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Models\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:06:19.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\LoginForm.Designer.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\LoginForm.Designer.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\LoginForm.Designer.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:13:47.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TicketListForm.resx",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketListForm.resx",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Forms\\TicketListForm.resx",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Forms\\TicketListForm.resx",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Forms\\TicketListForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-15T17:06:41.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateTicketDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\CreateTicketDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Models\\CreateTicketDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\CreateTicketDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Models\\CreateTicketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:04:45.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SupportTicketSystem.Desktop.csproj",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\SupportTicketSystem.Desktop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T09:02:45.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Program.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Program.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Program.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAxwA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:01:03.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.Desktop\\Models\\User.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.Desktop\\Models\\User.cs",
+              "RelativeToolTip": "SupportTicketSystem.Desktop\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T09:05:29.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Services\\AuthService.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Services\\AuthService.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:28:05.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Program.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Program.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:51:10.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T15:12:35.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SupportTicketSystem.API.csproj",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\SupportTicketSystem.API.csproj",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\SupportTicketSystem.API.csproj",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\SupportTicketSystem.API.csproj",
+              "RelativeToolTip": "SupportTicketSystem.API\\SupportTicketSystem.API.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-13T14:33:57.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Services\\IAuthService.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:27:26.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Controllers\\TicketsController.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Controllers\\TicketsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T16:01:32.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ITicketService.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Services\\ITicketService.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Services\\ITicketService.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Services\\ITicketService.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Services\\ITicketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:16:03.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Services\\TicketService.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Services\\TicketService.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Services\\TicketService.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAmwHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:16:39.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UpdateStatusDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\UpdateStatusDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\DTOs\\UpdateStatusDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\UpdateStatusDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\DTOs\\UpdateStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T17:55:18.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AddCommentDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\AddCommentDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\DTOs\\AddCommentDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\AddCommentDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\DTOs\\AddCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T18:00:47.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AssignTicketDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\AssignTicketDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\DTOs\\AssignTicketDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\AssignTicketDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\DTOs\\AssignTicketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T17:48:53.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CreateTicketDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\CreateTicketDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\DTOs\\CreateTicketDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\CreateTicketDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\DTOs\\CreateTicketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T15:59:04.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\DTOs\\LoginDto.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T15:11:37.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Models\\User.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Models\\User.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:36:41.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20260313145709_InitialCreate.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Migrations\\20260313145709_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Migrations\\20260313145709_InitialCreate.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Migrations\\20260313145709_InitialCreate.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Migrations\\20260313145709_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:57:10.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\appsettings.json",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\appsettings.json",
+              "RelativeToolTip": "SupportTicketSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T14:41:46.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TicketComment.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Models\\TicketComment.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Models\\TicketComment.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Models\\TicketComment.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Models\\TicketComment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:39:20.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TicketStatusHistory.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Models\\TicketStatusHistory.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Models\\TicketStatusHistory.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Models\\TicketStatusHistory.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Models\\TicketStatusHistory.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:40:06.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:40:53.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\Models\\Ticket.cs",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\Models\\Ticket.cs",
+              "RelativeToolTip": "SupportTicketSystem.API\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:38:20.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SupportTicketSystem.API.http",
+              "DocumentMoniker": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\SupportTicketSystem.API.http",
+              "RelativeDocumentMoniker": "SupportTicketSystem.API\\SupportTicketSystem.API.http",
+              "ToolTip": "D:\\SupportTicketSystem_Assesment\\SupportTicketSystem\\SupportTicketSystem.API\\SupportTicketSystem.API.http",
+              "RelativeToolTip": "SupportTicketSystem.API\\SupportTicketSystem.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-13T14:32:38.185Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

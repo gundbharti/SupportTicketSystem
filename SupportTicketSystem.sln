@@ -1,11 +1,26 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36915.13 d17.14
+VisualStudioVersion = 17.14.36915.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SupportTicketSystem.API", "SupportTicketSystem.API\SupportTicketSystem.API.csproj", "{C2124E2E-113E-49E8-8E91-29CD7A25DFE8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SupportTicketSystem.Desktop", "SupportTicketSystem.Desktop\SupportTicketSystem.Desktop.csproj", "{779F56D8-0EFB-4666-8F58-42B06EE1ACBD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Database", "Database", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_temp2.sql = C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_temp2.sql
+		C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_ticketcomments.sql = C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_ticketcomments.sql
+		C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_tickets.sql = C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_tickets.sql
+		C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_ticketstatushistory.sql = C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_ticketstatushistory.sql
+		C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_users.sql = C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem_users.sql
+		C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem___efmigrationshistory.sql = C:\Users\HP\OneDrive\Documents\SupportTicketSystemExport\SupportTicketSystem\supportticketsystem___efmigrationshistory.sql
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
